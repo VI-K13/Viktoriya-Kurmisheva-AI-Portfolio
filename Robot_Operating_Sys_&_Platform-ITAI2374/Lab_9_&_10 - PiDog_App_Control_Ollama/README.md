@@ -38,7 +38,7 @@ This lab helped me understand how an app, a Raspberry Pi, and a robot can work t
 
 ## Project File
 
-- [Lab 9 & 10 - App Control and Ollama Voice Interaction Reflection (PDF)](L09_L10_ITAI2374_Viktoriya_Kurmisheva.pdf)
+- [Lab 9 & 10 Reflection (PDF)](L09_%26_L010_ITAI2374_Viktoriya_Kurmisheva.pdf)
 
 ## How to View and Reproduce
 
