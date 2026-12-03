@@ -37,7 +37,6 @@ This lab taught me how to combine written explanations with executable code, org
 
 - [My First Jupyter Notebook](My_First_Notebook_Viktoriya.ipynb) - Introductory Google Colab notebook with a Markdown cell and a Python print statement.
 - [Lab Journal (PDF)](A01_Viktoriya_Kurmisheva_ITAI1378.pdf) - My two-page reflection covering the setup, notebook creation, branches, commits, and challenges.
-- [Original Repository README](docs/Original_Repository_README.md) - The short README preserved from the original GitHub repository.
 - [Original GitHub Repository](https://github.com/VI-K13/jupyter-exploration) - The first public repository created for this assignment.
 
 ## How to Run
