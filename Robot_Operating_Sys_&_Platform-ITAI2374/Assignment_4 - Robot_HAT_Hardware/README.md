@@ -31,8 +31,9 @@ I completed a technical report describing the Robot HAT's main hardware componen
 
 ## Project Files
 
-- [Assignment 4 - Robot HAT Technical Report (PDF)](Assignment_4_Viktoriya_Kurmisheva%283%29.pdf)
-- [Assignment 4 - Robot HAT Presentation (PPTX)](Assignment_4_Robot_HAT_Presentation%285%29.pptx)
+- [Technical Report (PDF)](Assignment_4_Viktoriya_Kurmisheva.pdf)
+
+- [Presentation (PPTX)](Assignment_4_Robot_HAT_Presentation.pptx)
 
 ## How to View
 
