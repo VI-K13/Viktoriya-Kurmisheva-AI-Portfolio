@@ -72,3 +72,10 @@ These projects helped me understand how AI systems work beyond theoretical examp
 They also taught me the importance of documenting limitations, testing different approaches, and making practical decisions when a solution does not work as expected.
 
 This portfolio reflects the experience and skills I developed through my coursework and continues to serve as a record of my learning.
+
+## Contact
+
+Feel free to reach out if you have any questions about my projects or would like to connect.
+
+- **Email:** [vika.kurmisheva@gmail.com](mailto:vika.kurmisheva@gmail.com)
+- **GitHub:** [VI-K13](https://github.com/VI-K13)
